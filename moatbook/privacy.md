@@ -87,4 +87,4 @@ If we update this policy, we will revise the "Last updated" date at the top. Con
 
 Questions about this privacy policy?
 
-Email: [hello@moatbook.app](mailto:hello@moatbook.app)
+Email: [hello.houseofdroid@gmail.com](mailto:hello.houseofdroid@gmail.com)
