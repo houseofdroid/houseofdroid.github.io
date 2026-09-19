@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**DashCricket** — Last updated: August 2026
+**DashCricket** — Last updated: September 2026
 
 ---
 
@@ -50,10 +50,13 @@ result) tied to your anonymous device id — no personal information.
 ### Anonymous analytics and crash diagnostics
 To understand how the game is used and to fix problems, we record pseudonymous
 events (e.g. app opened, a match started/finished and its result, connection
-outcomes) and, when the app hits an error, the error message, a stack trace, and
-basic device info (model, OS version). All of it is tied to the random device id,
-contains **no** personal information, and is processed on **our own** Amazon Web
-Services infrastructure — not shared with any third-party analytics service.
+outcomes) and, when the app hits an error, the error message and a stack trace.
+All of it is tied to the random device id, contains **no** personal information,
+and is processed on **our own** Amazon Web Services infrastructure — not shared
+with any third-party analytics service.
+
+We do **not** collect your device model, operating-system version, or any other
+device fingerprint.
 
 ---
 
